@@ -16,7 +16,7 @@ Each todo gets its ID from a counter stored in a `useRef`, so two todos added in
 - TypeScript 7 type-checks `src/App.jsx` and `src/index.jsx` through JSDoc annotations (`checkJs`). `tsc` is the native TypeScript 7 compiler, installed under the alias `@typescript/native`.
 - Jest 30 with ts-jest and Testing Library runs the tests in `src/App.test.jsx`. ts-jest needs the TypeScript 6 compiler API, so the `typescript` package name points at `@typescript/typescript6`. `tsc6` runs that older compiler.
 - ESLint 10 lints the project, with the React hooks rules enabled for `src/`.
-- Bun is the package manager. `package.json` pins `bun@1.4.2`.
+- Bun is the package manager. `package.json` pins `bun@1.4.5`.
 
 ## Requirements
 
