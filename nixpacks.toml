@@ -2,7 +2,7 @@
 nixPkgs = ["nodejs_24", "bun"]
 
 [phases.install]
-cmds = ["bun install --frozen-lockfile"]
+cmds = ["npx --yes bun@1.4.5 install --frozen-lockfile"]
 
 [phases.build]
 cmds = ["bun run build"]

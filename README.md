@@ -51,7 +51,7 @@ The app code reads no environment variables. The `start:prod` script reads `PORT
 
 `nixpacks.toml` configures a Nixpacks build with Node 24 and Bun. It runs `bun install --frozen-lockfile`, then `bun run build`, and starts the app with `bun run start:prod`.
 
-Nixpacks 1.41 pins this setup to Node 24.10.0 and Bun 1.3.0. Bun 1.3.0 only reads a `bun.lock` with `lockfileVersion` 1. Update the lockfile in place with `bun update` or `bun install`. A newer Bun writes version 2 when it creates the file from scratch, and version 3 when `overrides` has a scoped entry. Both fail the deploy.
+Nixpacks uses Bun 1.4.5 for the frozen install. The scoped override patches minimatch in test-exclude while keeping serve-handler on its compatible version. Bun 1.3.0 cannot read this lockfile.
 
 ## Project layout
 
